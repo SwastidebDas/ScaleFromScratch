@@ -1,0 +1,22 @@
+{
+  "name": "monsterapplication",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "ssh2": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "@types/ssh2": "^1.15.6"
+  }
+}
